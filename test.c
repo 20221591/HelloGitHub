@@ -7,6 +7,6 @@ int main() {
     printf("  Name       : Donghun Lee              \n");
     printf("========================================\n");
     printf("Hello, GitHub! Local repository test. \n");
-    
+    printf("성공");
     return 0;
 }
